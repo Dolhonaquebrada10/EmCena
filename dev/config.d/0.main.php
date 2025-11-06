@@ -10,6 +10,10 @@ return [
 
     'app.mode' => $_ENV['APP_MODE'],
 
+       // Define o tema ativo no site principal. Deve ser informado o namespace do tema e neste deve existir uma classe Theme.
+    'themes.active' => 'TecendosFuturos',
+
+
     // deixe true somente se estiver trabalhando nos mapeamentos das entidades
     'doctrine.isDev' => false, 
 
