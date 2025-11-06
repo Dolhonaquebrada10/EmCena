@@ -25,6 +25,7 @@ services:
       - ../plugins/SpamDetector:/var/www/src/plugins/SpamDetector
       - ../plugins/Accessibility:/var/www/src/plugins/Accessibility
 
+      - ../themes/TecendosFuturos:/var/www/src/themes/TecendosFuturos
     environment:
       - PENDING_PCACHE_RECREATION_INTERVAL=10
       - JOBS_INTERVAL=10
