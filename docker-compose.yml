@@ -40,7 +40,6 @@ services:
       - ./docker-data/sessions:/var/www/var/sessions
       - ./docker-data/logs:/var/www/var/logs
 
-      - ../themes/TecendosFuturos:/var/www/src/themes/TecendosFuturos
       - ./docker/production/config.d:/var/www/config/prod.d
     links:
       - db

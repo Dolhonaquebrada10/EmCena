@@ -8,5 +8,13 @@ return [
         'Accessibility',
         'AdminLoginAsUser',
         'Analytics',
+        'MapasBlame' => [
+            'namespace' => 'MapasBlame',
+            'config' => [
+                'request.logData.PATCH' => function ($data) {
+                    return $data;
+                },
+            ]
+        ],
     ]
 ];
