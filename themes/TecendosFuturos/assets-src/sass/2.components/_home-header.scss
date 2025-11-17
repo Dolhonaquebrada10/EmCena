@@ -1,0 +1,32 @@
+.home-header {
+    background-color: #111;
+    aspect-ratio: 1440 / 598;
+
+    &__content {
+        margin-inline: auto;
+        max-width: size(1200);
+
+        &::before {
+            background: rgba(#111, 0.8);
+
+            @media screen and (min-width: size(1200)) {
+                background: none;
+            }
+        }
+    }
+
+    &__main {
+        margin-inline-end: auto;
+        max-width: size(470);
+    }
+
+    &__title {
+        font-family: var(--mc-font-headings);
+        text-transform: uppercase;
+    }
+
+    &__description {
+        font-family: var(--mc-font-body);
+        font-size: size(18);
+    }
+}
