@@ -1,0 +1,18 @@
+.home-register {
+
+    &__content {
+
+        &--title {
+            font-family: var(--mc-font-headings);
+            text-transform: uppercase;
+        }
+
+        &--description {
+            font-family: var(--mc-font-body);
+        }
+
+        &--button {
+            color: #111;
+        }
+    }
+}

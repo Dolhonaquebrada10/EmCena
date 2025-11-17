@@ -55,7 +55,7 @@ $helper-700: #646CE8;
 $home-opportunities: #FF5B38;
 $home-feature: #FCC433;
 $home-entities: #FFFFFF;
-$home-register: #0B3DA1;
+$home-register: #CE0000;
 $home-developers: #FFFFFF;
 
 // // Neutral colors
@@ -95,4 +95,6 @@ $font-weight-bold: 600;
 @import '2.components/home';
 @import '2.components/home-agents';
 @import '2.components/home-entities';
+@import '2.components/home-feature';
 @import '2.components/home-header';
+@import '2.components/home-register';
