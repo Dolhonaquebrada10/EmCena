@@ -1,0 +1,87 @@
+@use 'sass:color';
+
+// COLORS
+$black: #000000;
+$error: #CE0000;
+$gray-100: #DDDDDD;
+$gray-300: #B0B0B0;
+$gray-700: #545454;
+$warning: #FFDE59;
+$white: #FFFFFF;
+
+// Brand colors
+$primary-300: #545454;
+$primary-500: #000000;
+$primary-700: #222222;
+$secondary-300: #FF8080;
+$secondary-500: #CE0000;
+$secondary-700: #800000;
+
+// Entities colors
+$opportunities-300: #FFF2BD;
+$opportunities-500: #FFDE59;
+$opportunities-700: #BD9700;
+$events-300: #B4B8E9;
+$events-500: #646CE8;
+$events-700: #0D0F2C;
+$agents-300: #F8D1A5;
+$agents-500: #EC8A1A;
+$agents-700: #92530C;
+$spaces-300: #B4E675;
+$spaces-500: #69A51E;
+$spaces-700: #314E0E;
+
+$seals-500: #1E1E1E;
+
+// Feedback colors
+$danger-300: #FF8080;
+$danger-500: #CE0000;
+$danger-700: #800000;
+$success-300: #B4E675;
+$success-500: #69A51E;
+$success-700: #314E0E;
+$warning-300: #FFF2BD;
+$warning-500: #FFDE59;
+$warning-700: #BD9700;
+$helper-300: #B4B8E9;
+$helper-500: #646CE8;
+$helper-700: #646CE8;
+
+// home
+$home-opportunities: #FF5B38;
+$home-feature: #FCC433;
+$home-entities: #FFFFFF;
+$home-register: #0B3DA1;
+$home-developers: #FFFFFF;
+
+// // Neutral colors
+$low-300: #545454;
+$low-500: #000000;
+$low-700: #222222;
+$high-300: #F5F5F5;
+$high-500: #FFFFFF;
+$high-700: #DDDDDD;
+
+// // FONTS
+$font-body: 'Raleway', sans-serif;
+$font-headings: 'Raleway', sans-serif;
+
+$font-weight-bold: 600;
+
+// // Borders radius
+// $border-radius-xs: 4px;
+// $border-radius-sm: 8px;
+// $border-radius-pill: 64px;
+
+// // Borders
+// $border-hairline: 1px solid;
+// $border-solid: 2px solid;
+
+// // Shadows
+// $shadow-lv-1: 0px 4px 8px rgba(0, 0, 0, 0.16);
+// $shadow-lv-2: 0px 8px 16px rgba(0, 0, 0, 0.16);
+// $shadow-lv-3: 0px 8px 24px rgba(0, 0, 0, 0.16);
+// $shadow-lv-4: 0px 16px 48px rgba(0, 0, 0, 0.16);
+// $shadow-lv-1-up: 0px -4px 8px rgba(0, 0, 0, 0.16);
+
+@import '../../../BaseV2/assets-src/sass/theme-BaseV2';
