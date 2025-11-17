@@ -63,8 +63,8 @@ $high-500: #FFFFFF;
 $high-700: #DDDDDD;
 
 // // FONTS
-$font-body: 'Raleway', sans-serif;
-$font-headings: 'Raleway', sans-serif;
+$font-body: 'Rubik', sans-serif;
+$font-headings: 'Rubik One', sans-serif;
 
 $font-weight-bold: 600;
 
@@ -85,3 +85,5 @@ $font-weight-bold: 600;
 // $shadow-lv-1-up: 0px -4px 8px rgba(0, 0, 0, 0.16);
 
 @import '../../../BaseV2/assets-src/sass/theme-BaseV2';
+
+@import '0.settings/typography';
