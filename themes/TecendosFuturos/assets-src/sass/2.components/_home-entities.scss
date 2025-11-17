@@ -1,0 +1,87 @@
+.home-entities {
+
+    &__content--cards {
+
+        .card__left {
+            border-radius: size(16) 0 0 size(16);
+
+            &--content-icon {
+
+                .iconify {
+                    color: #111;
+                }
+
+                &.project__background {
+                    background-color: var(--mc-projects-300);
+                }
+            }
+
+            &--content-title {
+
+                .title {
+                    font-family: var(--mc-font-body);
+                    text-transform: capitalize;
+                }
+            }
+
+            &--img {
+                height: size(156);
+            }
+
+            .agent__background + .card__left--content-title {
+                color: var(--mc-agents-300);
+            }
+
+            .event__background + .card__left--content-title {
+                color: var(--mc-events-300);
+            }
+
+            .opportunity__background + .card__left--content-title {
+                color: var(--mc-opportunities-300);
+            }
+
+            .project__background + .card__left--content-title {
+                color: var(--mc-projects-300);
+            }
+
+            .space__background + .card__left--content-title {
+                color: var(--mc-spaces-300);
+            }
+        }
+
+        .card__right {
+            background-color: var(--mc-low-700);
+            border-radius: 0 size(16) size(16) 0;
+            color: var(--mc-white);
+
+            p {
+                font-family: var(--mc-font-body);
+            }
+
+            a {
+                font-size: size(18);
+                font-weight: var(--mc-font-bold);
+            }
+
+            .agent__color {
+                color: var(--mc-agents-300);
+            }
+
+            .event__color {
+                color: var(--mc-events-300);
+            }
+
+            .opportunity__color {
+                color: var(--mc-opportunities-300);
+            }
+
+            .project__color {
+                color: var(--mc-projects-300);
+            }
+
+            .space__color {
+                color: var(--mc-spaces-300);
+            }
+        }
+    }
+}

@@ -31,6 +31,9 @@ $agents-700: #BD9700;
 $spaces-300: #B4E675;
 $spaces-500: #69A51E;
 $spaces-700: #314E0E;
+$projects-300: #F3C0DC;
+$projects-500: #CE0071;
+$projects-700: #670039;
 
 $seals-500: #1E1E1E;
 
@@ -89,3 +92,7 @@ $font-weight-bold: 600;
 
 @import '0.settings/typography';
 @import '0.settings/global';
+@import '2.components/home';
+@import '2.components/home-agents';
+@import '2.components/home-entities';
+@import '2.components/home-header';

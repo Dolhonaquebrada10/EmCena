@@ -1,0 +1,15 @@
+.controller-site.action-index {
+
+    .title {
+        font-family: var(--mc-font-headings);
+        margin-bottom: 1em;
+        text-transform: uppercase;
+    }
+
+    .description {
+
+        p {
+            font-family: var(--mc-font-body);
+        }
+    }
+}
