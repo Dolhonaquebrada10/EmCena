@@ -44,3 +44,6 @@ $this->import('
 	</div>
 </div>
 
+<div class="home-agents__after">
+	<img src="<?php $this->asset('img/agents-bottom.jpg') ?>" alt="" aria-hidden="true" height="65" width="1440">
+</div>
