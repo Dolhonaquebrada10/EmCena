@@ -1,0 +1,33 @@
+.main-header {
+
+    .mc-header-menu--item {
+
+        &.sobre:hover {
+
+            .icon {
+                background-color: var(--mc-secondary-500);
+            }
+
+            .label {
+                color: var(--mc-secondary-500);
+            }
+        }
+    }
+}
+
+.controller-site.action-sobre {
+
+    .mc-header-menu--item {
+
+        &.sobre {
+
+            .icon {
+                background-color: var(--mc-secondary-500);
+            }
+
+            .label {
+                color: var(--mc-secondary-500);
+            }
+        }
+    }
+}
