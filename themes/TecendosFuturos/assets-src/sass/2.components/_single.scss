@@ -1,0 +1,29 @@
+.action-single {
+
+    .entity-header {
+        background-color: var(--mc-home-entities);
+        background-image: var(--mc-entities-bg);
+
+        &__single {
+
+            &--cover {
+                position: relative;
+                padding: 0;
+
+                img {
+                    bottom: 0;
+                    position: absolute;
+                    max-width: 100%;
+                }
+            }
+
+            &--content {
+                background-color: color(from var(--mc-home-entities) srgb r g b / 0.8);
+            }
+        }
+
+        .agent__color {
+            color: var(--mc-agents-700);
+        }
+    }
+}

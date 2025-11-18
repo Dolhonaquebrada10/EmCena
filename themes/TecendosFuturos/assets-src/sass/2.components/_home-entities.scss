@@ -1,6 +1,6 @@
 .home-entities {
-    background-color: white;
-    background-image: var(--mc-home-entities-bg);
+    background-color: var(--mc-home-entities);
+    background-image: var(--mc-entities-bg);
     background-size: cover;
 
     &__content--cards {

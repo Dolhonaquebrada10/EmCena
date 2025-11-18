@@ -16,7 +16,7 @@ $this->import('
 ?>
 <home-header></home-header>
 <home-agents></home-agents>
-<home-entities style="--mc-home-entities-bg: url('<?php $this->asset('img/fundo-branco.jpg') ?>')"></home-entities>
+<home-entities style="--mc-entities-bg: url('<?php $this->asset('img/fundo-branco.jpg') ?>')"></home-entities>
 <home-feature></home-feature>
 <home-register></home-register>
 <home-map></home-map>
