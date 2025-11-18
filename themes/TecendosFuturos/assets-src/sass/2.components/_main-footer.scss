@@ -5,6 +5,10 @@
 
         &--logo-img {
             justify-content: start;
+
+            img {
+                max-width: 100%;
+            }
         }
 
         &--links-group {

@@ -14,10 +14,17 @@
         }
     }
 
+    &__content {
+
+        @include mobile {
+            gap: size(22);
+        }
+    }
+
     &__advisory-14 {
 
         @include mobile {
-            height: size(48);
+            height: size(32);
         }
     }
 }
