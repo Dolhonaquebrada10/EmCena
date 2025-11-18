@@ -20,7 +20,7 @@ $config = $app->config['social-media'];
         </div>
         <div class="main-footer__content--logo">
             <div class="main-footer__content--logo-img">
-                <img src="<?php //$this->asset('/img/logo-branco.svg') ?>" alt="<?= $app->siteName ?>">
+                <img src="<?php $this->asset('/img/logo-branco.png') ?>" alt="<?= $app->siteName ?>">
             </div>
 
             <div class="main-footer__content--logo-share">
