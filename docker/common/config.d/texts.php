@@ -3,8 +3,8 @@
 use \MapasCulturais\i;
 
 return [
-    "text:home-header.title" => i::__("Olá, você está no Em Cena!"),
-    "text:home-header.description" => i::__("seja, jovens que participam ativamente das atividades comunitárias, consigam ligar artistas locais a espaços de referência dentro da comunidade, para que com o tempo,  se concretize uma cena cultural no território."),
+    "text:home-header.title" => i::__("Boas-vindas você chegou ao Mapas Culturais do projeto EM CENA"),
+    "text:home-header.description" => i::__("O Em Cena é uma plataforma para que as juventudes articuladoras de Heliópolis, ou seja, jovens que participam ativamente das atividades comunitárias, consigam ligar artistas locais a espaços de referência dentro da comunidade, para que com o tempo,  se concretize uma cena cultural no território."),
     "text:home-opportunities.description" => i::__("Cadastre-se, participe de editais e oportunidades e concorra aos benefícios."),
     "text:home-entities.opportunities" => i::__("A página “oportunidades” é o espaço onde os próprios artistas podem divulgar suas atividades culturais. Compartilhe suas apresentações, exposições, oficinas e projetos, alcance novos públicos e fortaleça a cena artística do território."),
     "text:home-entities.events" => i::__("A página “eventos” reúne as atividades culturais disponíveis no território. Descubra apresentações, oficinas, exposições e outras iniciativas abertas ao público, e fique por dentro do que está acontecendo na cena artística local."),
