@@ -5,7 +5,14 @@
     &__content--cards {
 
         .card__left {
-            border-radius: size(16) 0 0 size(16);
+
+            @include desktop {
+                border-radius: size(16) 0 0 size(16);
+            }
+
+            &--content {
+                background-color: transparent;
+            }
 
             &--content-icon {
 
@@ -53,11 +60,15 @@
 
         .card__right {
             background-color: var(--mc-low-700);
-            border-radius: 0 size(16) size(16) 0;
             color: var(--mc-white);
+
+            @include desktop {
+                border-radius: 0 size(16) size(16) 0;
+            }
 
             p {
                 font-family: var(--mc-font-body);
+                font-size: size(14);
             }
 
             a {
