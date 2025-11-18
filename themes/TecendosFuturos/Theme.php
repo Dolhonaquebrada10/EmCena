@@ -2,11 +2,10 @@
 namespace TecendosFuturos;
 
 use MapasCulturais\App;
+use MapasCulturais\i;
 
-
-// class Theme extends \Subsite\Theme {
 class Theme extends \MapasCulturais\Themes\BaseV2\Theme {
- 
+
     static function getThemeFolder() {
         return __DIR__;
     }
@@ -16,10 +15,14 @@ class Theme extends \MapasCulturais\Themes\BaseV2\Theme {
 
         $app = App::i();
 
-          // Insere o menu sobre no header
-        $app->hook('template(<<*>>.<<*>>.mc-header-menu-opportunity):before', function() {
-            $this->part('mc-header-menu-');
+        $app->hook('GET(site.sobre)', function() {
+            /** @var App $this */
+            $this->render('sobre', []);
         });
-        
+
+        /* ALTERA OS TÍTULOS DAS PÁGINAS */
+        $app->hook('view.title(site.sobre)', function(&$title) {
+            $title = i::__('Sobre o projeto');
+        });
     }
 }
