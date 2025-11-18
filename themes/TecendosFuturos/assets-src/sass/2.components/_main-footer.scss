@@ -1,0 +1,35 @@
+.main-footer {
+    background-color: var(--mc-primary-500);
+
+    &__content {
+
+        &--links-group {
+
+            li {
+                color: var(--mc-white);
+
+                a {
+                    color: inherit;
+                }
+
+                &:first-child {
+
+                    a {
+                        color: var(--mc-secondary-500);
+                    }
+                }
+            }
+        }
+    }
+
+    &__reg {
+        background-color: var(--mc-secondary-700);
+    }
+
+    &__reg-content {
+
+        p {
+            font-family: var(--mc-font-body);
+        }
+    }
+}
