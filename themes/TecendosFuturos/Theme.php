@@ -36,10 +36,15 @@ class Theme extends \MapasCulturais\Themes\BaseV2\Theme {
         <?php
         });
 
+        $app->hook('template(<<*>>.<<*>>.mc-header-menu-user):after', function() use($app) {
+            /** @var App $this */
+        ?>
+            <img class="main-header__advisory-14" src="<?php $this->asset('img/advisory-14.png') ?>" alt="Site restrito a maiores de 14 anos" v-tooltip="'Site restrito a maiores de 14 anos'">
+        <?php
+        });
+
         $app->hook('component(mc-icon).iconset', function(&$iconset) {
             $iconset['sobre'] = 'entypo:info';
         });
-
-        // entypo:info
     }
 }

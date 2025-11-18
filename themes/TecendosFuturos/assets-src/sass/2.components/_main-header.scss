@@ -13,6 +13,13 @@
             }
         }
     }
+
+    &__advisory-14 {
+
+        @include mobile {
+            height: size(48);
+        }
+    }
 }
 
 .controller-site.action-sobre {
