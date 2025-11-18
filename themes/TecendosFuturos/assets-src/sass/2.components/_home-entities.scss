@@ -1,6 +1,6 @@
 .home-entities {
     background-color: white;
-    // background-image: url('../img/fundo-parede.jpg');
+    background-image: var(--mc-home-entities-bg);
 
     &__content--cards {
 
