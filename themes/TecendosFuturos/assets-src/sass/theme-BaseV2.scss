@@ -103,3 +103,13 @@ $font-weight-bold: 600;
 @import '2.components/main-header';
 @import '2.components/single';
 @import '2.components/static-page';
+
+
+.video-license-text,
+.gallery-license-text {
+    display: inline-block;
+    margin-left: 10px;
+    font-size: 0.9em;
+    color: #666;
+    font-weight: normal;
+}
