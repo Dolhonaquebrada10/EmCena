@@ -52,14 +52,14 @@ $config = $app->config['social-media'];
                         <mc-icon class="event__color" name="event"></mc-icon> <?php i::_e('Eventos'); ?>
                     </a>
                 </li>
-                <li v-if="global.enabledEntities.opportunities">
-                    <a href="<?= $app->createUrl('search', 'opportunities') ?>">
-                        <mc-icon class="opportunity__color" name="opportunity"></mc-icon> <?= $this->text('main-footer', i::__('Oportunidades')); ?>
-                    </a>
-                </li>
                 <li v-if="global.enabledEntities.spaces">
                     <a href="<?= $app->createUrl('search', 'spaces') ?>">
                         <mc-icon class="space__color" name="space"></mc-icon> <?php i::_e('Espaços'); ?>
+                    </a>
+                </li>
+                <li v-if="global.enabledEntities.opportunities">
+                    <a href="<?= $app->createUrl('search', 'opportunities') ?>">
+                        <mc-icon class="opportunity__color" name="opportunity"></mc-icon> <?= $this->text('main-footer', i::__('Oportunidades')); ?>
                     </a>
                 </li>
                 <li v-if="global.enabledEntities.projects">
