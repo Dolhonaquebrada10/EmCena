@@ -1,4 +1,16 @@
 .age-verification-modal {
-    background-color: rgba(black, 0.6);
-    backdrop-filter: blur(20px);
+    background-color: rgba(black, 0.5);
+
+    .modal__content {
+        max-width: size(600);
+        text-align: center;
+
+        & > * {
+            margin-block: size(16);
+        }
+
+        strong {
+            font-size: size(24);
+        }
+    }
 }

@@ -9,7 +9,7 @@ app.component('age-verification-modal', {
     },
 
     beforeMount () {
-        const verified = localStorage.getItem('ageVerification');
+        const verified = sessionStorage.getItem('ageVerification');
         if (verified != null) {
             this.verified = JSON.parse(verified);
         }
@@ -18,7 +18,7 @@ app.component('age-verification-modal', {
 
     methods: {
         confirm () {
-            localStorage.setItem('ageVerification', 'true');
+            sessionStorage.setItem('ageVerification', 'true');
             this.modalOpen = false;
             this.verified = true;
         },
