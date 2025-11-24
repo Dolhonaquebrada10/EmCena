@@ -6,6 +6,7 @@
 use MapasCulturais\i;
 
 $this->import('
+    age-verification-modal
     theme-logo
 ');
 $config = $app->config['social-media'];
@@ -142,3 +143,5 @@ $config = $app->config['social-media'];
     <?php $this->applyTemplateHook("main-footer", "end")?>
 </div>
 <?php $this->applyTemplateHook("main-footer", "after")?>
+
+<age-verification-modal></age-verification-modal>
