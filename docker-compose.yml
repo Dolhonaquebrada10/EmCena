@@ -39,6 +39,7 @@ services:
       - ./docker-data/saas-files:/var/www/var/saas-files
       - ./docker-data/sessions:/var/www/var/sessions
       - ./docker-data/logs:/var/www/var/logs
+      - ./docker/common/lgpd-terms:/var/www/config/lgpd-terms
 
       - ./docker/production/config.d:/var/www/config/prod.d
     links:
