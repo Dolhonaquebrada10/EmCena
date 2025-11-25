@@ -18,6 +18,7 @@ services:
 
       - ../docker/common/config.d:/var/www/config/common.d
       - ./config.d:/var/www/config/local.d
+      - ../docker/common/lgpd-terms:/var/www/config/lgpd-terms
 
       # themes and plugins
       - ../plugins/SamplePlugin:/var/www/src/plugins/SamplePlugin
