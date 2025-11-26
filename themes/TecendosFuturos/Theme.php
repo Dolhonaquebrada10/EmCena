@@ -58,12 +58,12 @@ class Theme extends \MapasCulturais\Themes\BaseV2\Theme {
         });
 
         // Hook para exibir licença de vídeos na single (visualização)
-        $app->hook('template(agent.single.entity-gallery-video):end', function() {
+        $app->hook('template(agent.single.entity-gallery-video-title):before', function() {
             $this->part('video-license-data');
         });
 
         // Hook para exibir licença de galeria na single (visualização)
-        $app->hook('template(agent.single.entity-gallery):end', function() {
+        $app->hook('template(agent.single.entity-gallery-title):before', function() {
             $this->part('gallery-license-data');
         });
     }
