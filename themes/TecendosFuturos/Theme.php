@@ -6,6 +6,10 @@ use MapasCulturais\i;
 
 class Theme extends \MapasCulturais\Themes\BaseV2\Theme {
 
+    static $requiredAgentFields = [
+        'dataDeNascimento',
+    ];
+
     static function getThemeFolder() {
         return __DIR__;
     }
@@ -13,7 +17,60 @@ class Theme extends \MapasCulturais\Themes\BaseV2\Theme {
     function _init() {
         parent::_init();
 
+        $self = $this;
         $app = App::i();
+
+
+        $app->hook('GET(agent.edit):before', function () use($self) {
+            /** @var Controllers\Agent $this */
+
+            $self->agentRequiredProperties(self::$requiredAgentFields);
+        });
+
+        $app->hook('PUT(agent.single):before', function () use($self) {
+            /** @var Controllers\Agent $this */
+            $self->agentRequiredProperties(self::$requiredAgentFields);
+        });
+
+        /* ALTERA O TIPO DE REQUISIÇÃO DO SALVAMENTO DE ESPAÇOS PARA PUT */
+        $app->hook('view(agent.edit).updateMethod', function(&$update_method) {
+            $update_method = 'PUT';
+        });
+
+        $app->hook('entity(Agent).validationErrors', function (&$errors) {
+            /** @var Entities\Agent $this */
+            $app = App::i();
+            
+            if($this->isNew() || $app->user->is('admin')) {
+               return; 
+            }
+
+            foreach(self::$requiredAgentFields as $field) {
+                if(!$this->$field && !isset($errors[$field])) {
+                    $errors[$field] = [i::__('campo obrigatório')];
+                }
+
+                $date = trim((string)$this->dataDeNascimento);
+                $birth = \DateTime::createFromFormat('Y-m-d', $date);
+                $erros_data = \DateTime::getLastErrors();
+
+                if (!$birth || $erros_data['warning_count'] > 0 || $erros_data['error_count'] > 0) {
+                    $errors['dataDeNascimento'] = [i::__('A data de nascimento é obrigatória')];
+                    return;
+                }
+
+                $now = new \DateTime();
+                $age = $now->diff($birth)->y;
+
+                if ($age < 14) {
+                    $errors['dataDeNascimento'] = [
+                        i::__('Você deve ter pelo menos 14 anos para se cadastrar.')
+                    ];
+                } 
+
+            }
+           
+        });
 
         $app->hook('GET(site.sobre)', function() {
             /** @var App $this */
@@ -88,5 +145,15 @@ class Theme extends \MapasCulturais\Themes\BaseV2\Theme {
             'type' => 'select',
             'options' => $options_license,
         ]);
+    }
+
+    public function agentRequiredProperties(array $required_metadata) {
+        $app = App::i();
+        $metadata = $app->getRegisteredMetadata('MapasCulturais\Entities\Agent');
+        foreach($metadata as $meta) {
+            if(in_array($meta->key, $required_metadata)) {
+                $meta->is_required = true;
+            }
+        }
     }
 }
