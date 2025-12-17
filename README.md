@@ -220,8 +220,3 @@ cp -r docker-data /caminho/para/backups/docker-data
 - Estrutura técnica derivada do **Mapas Culturais Base Project**
 - Projeto **Em Cena**, voltado ao fortalecimento da cena cultural de Heliópolis
 
----
-
-## 📄 Licença
-
-Este projeto segue a licença do Mapas Culturais, salvo indicação diferente em plugins ou temas específicos.
