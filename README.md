@@ -173,8 +173,6 @@ Esse script realiza:
 
 ## 💾 Backup
 
-Este projeto **não possui scripts automatizados de backup**.
-
 O backup deve ser realizado manualmente ou automatizado externamente, utilizando os comandos e diretórios abaixo.
 
 ### Backup do banco de dados
